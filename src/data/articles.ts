@@ -73,9 +73,9 @@ export const articles: Article[] = [
     slug: "baguio-field-trip-experience",
     title: "An Unforgettable Journey to the Summer Capital: My Baguio Field Trip Experience",
     excerpt:
-      "From a bumpy morning start to crisp Cordillera mountain air, towering stone castles, traditional Igorot attire, and giant St. Bernard companions on our January 17 field trip.",
+      "From a bumpy morning start to crisp Cordillera mountain air, towering stone castles, traditional Igorot attire, and giant St. Bernard companions on our January 17, 2026 field trip.",
     coverImage: "/assets/aistudio/received_2149566262518392_a6415524.jpeg",
-    date: "January 17",
+    date: "January 17, 2026",
     location: "Baguio City, Philippines",
     readTime: "4 min read",
     author: defaultAuthor,

@@ -37,7 +37,7 @@ export function About() {
                 </p>
                 <p>
                   This personal blog preserves stories from my travels and field experiences—starting
-                  with our memorable January 17 trip to Baguio City, the Summer Capital of the
+                  with our memorable January 17, 2026 trip to Baguio City, the Summer Capital of the
                   Philippines.
                 </p>
                 <p>

@@ -13,7 +13,7 @@ const searchableTopics = [
   { label: "Baguio City", query: "Baguio" },
   { label: "Igorot Stone Kingdom", query: "Igorot" },
   { label: "Traditional Attire", query: "Culture" },
-  { label: "January 17 Field Trip", query: "January" },
+  { label: "January 17, 2026 Field Trip", query: "January" },
 ];
 
 export function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {

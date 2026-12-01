@@ -158,7 +158,7 @@ export function BaguioBlogPost({ article }: BaguioBlogPostProps) {
                   <Calendar className="h-4 w-4 shrink-0 mt-0.5 text-accent" />
                   <div>
                     <dt className="sr-only">Date</dt>
-                    <dd>January 17 Field Trip</dd>
+                    <dd>January 17, 2026 Field Trip</dd>
                   </div>
                 </div>
                 <div className="flex items-start gap-2.5 text-ink-light">
@@ -225,7 +225,7 @@ export function BaguioBlogPost({ article }: BaguioBlogPostProps) {
             </h2>
             <p className="text-base sm:text-lg leading-[1.8] text-ink-light">
               Traveling to new places always brings excitement, and our field trip to Baguio City
-              last January 17 was no exception. Known as the Summer Capital of the Philippines
+              last January 17, 2026 was no exception. Known as the Summer Capital of the Philippines
               <button
                 type="button"
                 onClick={() => scrollToSection("footnotes")}

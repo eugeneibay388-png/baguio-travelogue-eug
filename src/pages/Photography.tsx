@@ -21,7 +21,7 @@ export function Photography() {
             className="mb-12 max-w-3xl"
           >
             <p className="text-sm text-ink-light mb-3">
-              January 17 · Baguio City, Philippines · By Eugene Ibay
+              January 17, 2026 · Baguio City, Philippines · By Eugene Ibay
             </p>
             <h1 className="font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl md:text-6xl text-balance">
               Baguio Field Trip Gallery
